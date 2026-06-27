@@ -1,0 +1,13 @@
+﻿data/raw/*.csv
+outputs/*.csv
+models/*.cbm
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+
+.venv/
+venv/
+*.DS_Store
+Thumbs.db
+
